@@ -1,5 +1,0 @@
-(version 1)
-(rule "Margen especial pista 3mm"
-    (condition "A.Width == 3mm && B.Net == 'GND'")
-    (constraint physical_clearance (min 4mm))
-)
