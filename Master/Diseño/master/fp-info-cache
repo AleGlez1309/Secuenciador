@@ -1,0 +1,50 @@
+12529373016668
+Libreria global
+ACDC-HLK-PM01
+Modulo AC-DC Hi-Link HLK-PM01, 32x18mm, 2 pines AC + 2 pines DC. ATENCION: lado AC maneja voltaje de red, mantener distancias de aislamiento.
+HLK-PM01 ACDC hilink power
+0
+4
+4
+Libreria global
+BOTON_TACTIL_2P_10x10
+Pulsador tactil generico 2 pines, 13x13mm (actualizado desde 10x10mm), 6mm alto. Pines en diagonal separados exactamente 8mm: pin1 cerca de esquina, pin2 cerca del centro. Taladro 1.1mm, pad 1.7mm.
+boton tactil pushbutton switch SPST 2 pin
+0
+2
+2
+Libreria global
+DC-DC-MH-MINI-360
+Convertidor DC-DC MH-MINI-360 (Mini360 clon), 17x11mm (medida de referencia Amazon: 0.669x0.433x0.157in). Pad1=IN- (arriba-der), Pad2=OUT+ (abajo-izq), Pad3=IN+ (abajo-der), Pad4=OUT- (arriba-izq), vistos desde el lado de las 4 letras impresas. Pines lo mas cerca posible de las esquinas.
+MH-MINI-360 mini360 dcdc buck
+0
+4
+4
+Libreria global
+ESP-01
+Modulo ESP-01 (ESP8266, AI-Thinker), 2x4 pines 2.54mm, placa 14.3x24.8mm
+ESP-01 ESP8266 AI-Thinker wifi
+0
+8
+8
+Libreria global
+ESP32_DEVKIT_38P_USBC
+ESP32-WROOM-32 DevKit 38 pines con USB-C, placa 55x29mm, micro arriba/USB-C abajo, 2.54mm pitch, separacion entre filas 22.86mm (0.9in). Pin1=VIN cerca de USB-C, pin19=3.3V cerca del micro, pin38=GND cerca del micro (lado derecho).
+ESP32 DevKit WROOM-32 38 pin USB-C
+0
+38
+38
+Libreria global
+PIR_MINI_AM312
+Sensor PIR mini tipo AM312/AS312 (Keyestudio KS0335), placa ~12x27mm, lente Fresnel redonda, 3 pines 2.54mm: VCC, OUT(centro), GND
+PIR AM312 AS312 KS0335 keyestudio motion sensor
+0
+3
+3
+Libreria global
+RYLR998_LORA
+Modulo LoRa REYAX RYLR998, UART 868/915MHz, antena integrada, 32x14x2.3mm, 5 pines: VDD,NRST,RXD,TXD,GND. VERIFICAR paso de pines (se asumio 2.54mm) contra el modulo fisico antes de fabricar
+RYLR998 REYAX LoRa UART wireless
+0
+5
+5
